@@ -71,3 +71,18 @@ nav a {
 #event-sum, #assignment-sum {
     cursor: pointer;
 }
+
+
+/* Changes formatting for screen width of 800px or less */
+@media (max-width: 800px) {
+  .event {
+    width: 55vw;
+  }
+}
+
+@media (max-width: 600px) {
+  #first-row {
+    flex-direction: column;
+  }
+}
+
